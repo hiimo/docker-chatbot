@@ -1,0 +1,11 @@
+```bash
+__pyccache__/
+*.pyc
+*.pyo
+*.log
+.git/
+.env
+venv/
+.vscode/
+idea/
+
